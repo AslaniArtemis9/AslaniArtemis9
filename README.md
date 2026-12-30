@@ -1,96 +1,76 @@
 <!--
-  Profile README for AslaniArtemis9
-  Focus: mathematics, scientific computing, and curiosity-driven learning.
+  GitHub profile README — AslaniArtemis9
+  A concise overview of scientific, mathematical, and software interests.
 -->
 
 <div align="center">
 
-# Hi, I'm Artemis 👋
+# Artemis Aslani
 
-### Mathematics enthusiast · Python developer · Science explorer
+### Mathematics · Physics · Astronomy · Scientific Computing
 
-*Exploring the universe through mathematics, code, and logic.*
+*Exploring scientific questions through mathematics, computation, and code.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-AslaniArtemis9-181717?style=for-the-badge&logo=github)](https://github.com/AslaniArtemis9)
-[![Profile](https://komarev.com/ghpvc/?username=AslaniArtemis9&style=for-the-badge&color=6C63FF)](https://github.com/AslaniArtemis9)
+[![GitHub](https://img.shields.io/badge/GitHub-AslaniArtemis9-181717?style=flat-square&logo=github)](https://github.com/AslaniArtemis9)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-59636e?style=flat-square&logo=github)](https://github.com/AslaniArtemis9?tab=repositories)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## Profile
 
-I'm a student with a strong curiosity for mathematics, science, and the deeper structures behind the universe. I enjoy turning ideas into practical experiments and learning how computational tools can help us explore complex concepts.
+Student and independent learner interested in mathematics, the physical sciences, philosophy, and software development. This profile brings together the subjects I study, the technologies I work with, and the projects I build.
 
-- 🔭 Currently developing **[MATHEMATICA-X](https://github.com/AslaniArtemis9/MATHEMATICA-X)**
-- 🧮 Interested in mathematical logic, calculus, and numerical methods
-- 🌌 Fascinated by astronomy, astrophysics, cosmology, and computational physics
-- 🏛️ Deeply interested in philosophy, especially philosophy of mathematics, science, logic, and the nature of knowledge
-- 🐍 Exploring Python and scientific programming
-- 📚 Always learning, questioning, and building
+## Fields
 
-## 🔬 Areas of Interest
+| Area | Topics |
+|---|---|
+| **Mathematics** | Mathematical logic, calculus, numerical analysis, symbolic computation, mathematical modelling |
+| **Physics** | Theoretical physics, quantum physics, computational physics |
+| **Astronomy** | Astronomy, astrophysics, cosmology |
+| **Computer Science** | Programming, algorithms, computational methods, software design |
+| **Web Development** | HTML, CSS, JavaScript, web-based applications |
+| **Software Engineering** | Project architecture, testing, validation, documentation, version control |
+| **Philosophy & Logic** | Philosophy of science, philosophy of mathematics, epistemology, metaphysics, critical reasoning |
 
-<p>
-  <img src="https://img.shields.io/badge/Philosophy-8A5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Philosophy_of_Science-8A5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Philosophy_of_Mathematics-8A5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Epistemology-8A5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Metaphysics-8A5CF6?style=flat-square" />
-</p>
+## Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Mathematics-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mathematical_Logic-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Philosophy_of_Mathematics-8A5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Calculus-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Numerical_Analysis-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Astronomy-182848?style=flat-square" />
-  <img src="https://img.shields.io/badge/Astrophysics-182848?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cosmology-182848?style=flat-square" />
-  <img src="https://img.shields.io/badge/Computational_Physics-182848?style=flat-square" />
-</p>
+### [ASTRA WORKFLOW](https://github.com/AslaniArtemis9/-ASTRA-WORKFLOW)
+A structured, evidence-oriented research and workflow project.
 
-## 🛠️ Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SymPy-3B5526?style=for-the-badge&logo=sympy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-## 🚀 Featured Project
+**Focus:** research organization, validation, documentation, software quality, and controlled workflows.
 
 ### [MATHEMATICA-X](https://github.com/AslaniArtemis9/MATHEMATICA-X)
+A Python-based project exploring mathematics and scientific computing.
 
-A Python-based exploration of mathematics and computational science.
+**Focus:** symbolic mathematics, numerical computation, mathematical methods, and scientific visualization.
 
-- Symbolic mathematics with **SymPy**
-- Numerical methods and mathematical computation
-- Interactive scientific interface with **Streamlit**
-- 3D mathematical visualizations with **Plotly**
-- A place to connect mathematical ideas with code
+## Technologies
 
-[![Explore MATHEMATICA-X](https://img.shields.io/badge/Explore_the_Project-6C63FF?style=for-the-badge&logo=github)](https://github.com/AslaniArtemis9/MATHEMATICA-X)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SymPy-3B5526?style=flat-square" alt="SymPy" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Git- F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-## 📊 GitHub Overview
+## GitHub Achievements
+
+[![Quickdraw](https://img.shields.io/badge/Achievement-Quickdraw-6f42c1?style=flat-square&logo=github)](https://github.com/AslaniArtemis9?tab=achievements)
+[![Pull Shark](https://img.shields.io/badge/Achievement-Pull%20Shark-0969da?style=flat-square&logo=github)](https://github.com/AslaniArtemis9?tab=achievements)
+
+[View GitHub achievements](https://github.com/AslaniArtemis9?tab=achievements)
+
+---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AslaniArtemis9&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AslaniArtemis9&layout=compact&hide_border=true&theme=tokyonight)
-
-</div>
-
-## ✨ A Thought I Like
-
-> “Somewhere, something incredible is waiting to be known.”
-
-<div align="center">
-
-**Building ideas into reality, one equation at a time.** ∞
+*Curiosity · Reasoning · Research · Implementation*
 
 </div>
